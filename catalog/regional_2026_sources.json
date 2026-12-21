@@ -1,7 +1,7 @@
 {
-  "verified_at": "2026-11-09",
+  "verified_at": "2026-12-21",
   "method": "standings-medal-v1",
-  "scope": "2026 ICPC 西安、成都、武汉、CCPC 长春正式赛；使用原榜完整赛时提交，排除打星。仅发布匿名终榜行和题目元数据。 新增 2026 CCPC 乐山已揭晓正式赛终榜。 新增 2026 ICPC 南京已揭晓正式赛终榜。",
+  "scope": "2026 ICPC 西安、成都、武汉、CCPC 长春正式赛；使用原榜完整赛时提交，排除打星。仅发布匿名终榜行和题目元数据。 新增 2026 CCPC 乐山已揭晓正式赛终榜。 新增 2026 ICPC 南京已揭晓正式赛终榜。 新增 2026 ICPC 沈阳完整终榜评级及 CCPC 荆州完整终榜评级。 新增 2026 CCPC 厦门完整终榜评级。 新增2026 ICPC南昌正式赛13题及完整终榜评级。",
   "contests": [
     {
       "id": "icpc-2026-西安",
@@ -96,7 +96,7 @@
       },
       "anonymous_snapshot": "historical_standings/ccpc2026leshan.json",
       "anonymous_snapshot_sha256": "d9c42eb5e2cd54f3886585c7fd191daa4cc7b646b3747df0a9b24716e3fd5547",
-      "mapping_note": "题号、题名来自 ICCPC 官方终榜。QOJ 单题映射仅收录已核验入口，其余待恢复登录浏览器后逐题核验。",
+      "mapping_note": "题号、题名来自 ICCPC 官方终榜；2026-11-14 对照 QOJ 4685 逐题核验 A–M 入口，题号为 24841–24853。",
       "scoring_note": "5483 条完整赛时提交，348 队中正式 300 队、打星 48 队。独立重算全部 348 队的 AC 集合、解题数、分钟罚时、正式资格和奖牌，与已解榜 API 逐队核对一致。评级统计唯一正式通过队，非 AC 提交数。"
     },
     {
@@ -116,8 +116,125 @@
       "rankland_source_sha256": "c345c6b2be8a569415078f7770212a8c472c3f753eb5af5cd25484a214fa3c14",
       "anonymous_snapshot": "historical_standings/icpc2026nanjing.json",
       "anonymous_snapshot_sha256": "cc63442a427c8050635582d7887ce05706e095141c46ef40518c11b5cac334f1",
-      "mapping_note": "已核验官方终榜 A–M 共 13 题；尚无补题入口和已核验题名，仅发布正式赛统计评级，单题平台映射待补。",
-      "scoring_note": "5115 条完整赛时提交，无冻结或待判。374 队中正式 332 队，326 队有 AC，打星 42 队。独立恢复全部队伍的 AC 集合、题数、罚时、正式身份，与已解榜 API 和 RankLand 逐队核对一致；金银铜 33/66/99 队，分界 6题1042分、4题745分、2题152分。"
+      "mapping_note": "2026-11-14 通过 QOJ 登录会话逐行核验 A–M 的题名、中文题面和单题编号 24854–24866。",
+      "scoring_note": "5115 条完整赛时提交，无冻结或待判。374 队中正式 332 队，326 队有 AC，打星 42 队。独立恢复全部队伍的 AC 集合、题数、罚时、正式身份，与已解榜 API 和 RankLand 逐队核对一致；金银铜 33/66/99 队，分界 6题1042分、4题745分、2题152分。",
+      "qoj_contest_id": 4686,
+      "qoj_url": "https://qoj.ac/contest/4686",
+      "problem_access": "login_required"
+    },
+    {
+      "id": "icpc-2026-沈阳",
+      "ranklist_url": "https://board.xcpcio.com/icpc/51st/shenyang?group=official",
+      "raw_source_urls": {
+        "config": "https://board.xcpcio.com/data/icpc/51st/shenyang/config.json",
+        "team": "https://board.xcpcio.com/data/icpc/51st/shenyang/team.json",
+        "run": "https://board.xcpcio.com/data/icpc/51st/shenyang/run.json"
+      },
+      "raw_source_sha256": {
+        "config": "6ebb7b448117725a925be70ab007b2edbc692c4df0558463747ce7dac264a03b",
+        "team": "5444559347020293e49cb5fe3574f52c809e1cb4a11143257f59d593764002c7",
+        "run": "11bcafff380e7ee086b4395b3b68ebed25c18e5488b276bb69b08f305df50756"
+      },
+      "anonymous_snapshot": "historical_standings/icpc2026shenyang.json",
+      "anonymous_snapshot_sha256": "a0d0ed06fd64f3655cce0eddb13f348b8dd6c5f14f4768a7bfecc3b029cd9251",
+      "mapping_note": "2026-11-17 核验补题题单、中文题面及原始题号；题面和配图已离线缓存。",
+      "scoring_note": "4902 条完整赛时提交，416 队中正式 401 队、398 队有 AC、打星 15 队。独立重建并逐队核对已解榜 API 的正式资格、逐题 AC、解题数、罚时和最后 AC 分钟，全部一致。采用原榜显式金银铜 40/80/120 队。",
+      "qoj_contest_id": 4699,
+      "source_url": "https://qoj.ac/contest/4699",
+      "source_label": "QOJ 补题（题面已缓存）",
+      "problem_access": "login_required",
+      "source_links": [
+        {
+          "url": "https://qoj.ac/contest/4699",
+          "label": "QOJ 补题"
+        }
+      ]
+    },
+    {
+      "id": "ccpc-2026-荆州",
+      "ranklist_url": "https://rank.iccpc.cn/r/a2a73311-951a-498c-b5f1-2e6bcc81de36",
+      "raw_source_urls": {
+        "rank": "https://rank.iccpc.cn/upload/outrank_attach/a2a73311-951a-498c-b5f1-2e6bcc81de36/rank.json"
+      },
+      "raw_source_sha256": {
+        "rank": "deb999c34655b2092a81e7f84c7e34e45cf25604d6a111f595a106eefb4533a6"
+      },
+      "mapping_note": "2026-11-17 核验补题题单、中文题面及原始题号；题面和配图已离线缓存。",
+      "anonymous_snapshot": "historical_standings/ccpc2026jingzhou.json",
+      "anonymous_snapshot_sha256": "41dffae261d059b1dd5607f78d523392d6dba531eed56aed900c42f6c606f192",
+      "scoring_note": "4403 条提交全部揭晓，逐队核对正式资格、逐题 AC、题数、罚时及奖牌均一致。官方 award_ratio=30020010，flg_award_base=1：300 支有提交正式队为基数，10%/30%/60% 累计向上取整至 [30, 90, 180]；累计秒罚时统一向下取整到分钟，CE 不罚时。",
+      "qoj_contest_id": 4706,
+      "source_url": "https://qoj.ac/contest/4706",
+      "source_label": "QOJ 补题（题面已缓存）",
+      "problem_access": "login_required",
+      "source_links": [
+        {
+          "url": "https://qoj.ac/contest/4706",
+          "label": "QOJ 补题"
+        }
+      ]
+    },
+    {
+      "id": "ccpc-2026-厦门",
+      "ranklist_url": "https://rank.iccpc.cn/r/1989b4be-6119-4676-86bd-3fb465f558ca",
+      "rankland_url": "https://rl.algoux.cn/ranklist/ccpc2026xiamen",
+      "raw_source_urls": {
+        "rank": "https://rank.iccpc.cn/upload/outrank_attach/1989b4be-6119-4676-86bd-3fb465f558ca/rank.json",
+        "rank_core": "https://rank.iccpc.cn/static/ojweb/csgoj/contest/rank_core.js?v=67c1b92820",
+        "rank_tool": "https://rank.iccpc.cn/static/ojweb/csgoj/contest/rank_tool.js?v=21a1aa3460",
+        "rank_award_engine": "https://rank.iccpc.cn/static/ojweb/csgoj/contest/rank_award_engine.js?v=a01c6e9b33"
+      },
+      "raw_source_sha256": {
+        "rank": "3f648ec6d54a7282f97db1e717778c5b25c202fdfc1c1355d890f9fd97f02a06",
+        "rank_core": "5c9d2440d04ba7e90549be5151dbd622c431e32978877220346707b7f8f964a1",
+        "rank_tool": "b64add737c135adf6a6f0b920e01db6296e8bc1b6df4bb0e38f44439c31da2e7",
+        "rank_award_engine": "68246ee530e8083548a2573451e9fbcde72535719630cedac2831d71efc858ea"
+      },
+      "anonymous_snapshot": "historical_standings/ccpc2026xiamen.json",
+      "anonymous_snapshot_sha256": "650d31f1db26bf76dc497aef815477ba9b08c9353ee326ee09b004365442e749",
+      "mapping_note": "题号、中文题名来自官方完整终榜；补题平台入口待核验。",
+      "scoring_note": "5195 条完整赛时提交全部判完；326 队中正式 300 队、打星 26 队，正式队均有提交和 AC。独立按首次 AC 累加秒级罚时，CE 不罚时、PE 罚时，末尾统一取整为分钟判并列；逐队与官方 RankCore / RankTool 重算的 AC 集合、解题数、秒罚时、正式身份和奖牌一致。奖牌累计名次 30/90/180，分别 30/60/90 队。另逐队对照 RankLand 全部 326 队，正式身份、AC 集合、题数和秒级罚时完全一致；RankLand 省略的 official 属性按其默认正式队语义解释。评级采用官方完整提交。",
+      "rankland_source_sha256": "570865626dcbff02d1291d923539688ec23fb857408df268945635c0f6f29168"
+    },
+    {
+      "id": "icpc-2026-上海",
+      "ranklist_url": "https://board.xcpcio.com/icpc/51st/shanghai?group=official",
+      "rankland_url": "https://rl.algoux.cn/ranklist/icpc2026shanghai",
+      "raw_source_urls": {
+        "config": "https://raw.githubusercontent.com/xcpcio/board-data/976f7fb8a61897e5255b6d398a370a8ae0a12380/data/icpc/51st/shanghai/config.json",
+        "team": "https://raw.githubusercontent.com/xcpcio/board-data/976f7fb8a61897e5255b6d398a370a8ae0a12380/data/icpc/51st/shanghai/team.json",
+        "run": "https://raw.githubusercontent.com/xcpcio/board-data/976f7fb8a61897e5255b6d398a370a8ae0a12380/data/icpc/51st/shanghai/run.json"
+      },
+      "raw_source_sha256": {
+        "config": "8ed88f9f40982416c3a73e442b2597f01a467c981ecceebb6b2aa460f54f77e3",
+        "team": "c51d650e039f05e85ff834b3acb3fdfd129827381617aada0eb6e4dc18f8a7bc",
+        "run": "40a5dfd1270b34a7e43304fcf57426872daf71a22ed0582f5cf77810a70c2073"
+      },
+      "rankland_normalized_sha256": "b31711ef1fe578d6561a37e51be62988621573b65dacf8055634a9aa956f3c0c",
+      "anonymous_snapshot": "historical_standings/icpc2026shanghai.json",
+      "anonymous_snapshot_sha256": "0e22607ee43f0386672afbe8dbbcf2b6e78e963b6472df2f9c10ab53b3354939",
+      "scoring_note": "从 XCPCIO 的 5068 条已判赛时提交重建终榜，逐队与 RankLand 的正式资格、AC 集合、解题数和罚时核对一致。361 支正式队中 360 支有 AC，排除 29 支打星队。金银铜分别为 36、72、108 队。",
+      "qoj_contest_url": "https://qoj.ac/contest/5575",
+      "mapping_note": "2026-12-14 使用已登录且有比赛权限的账号，逐行核对 A–M 的 QOJ 单题入口并与官方中文题册目录交叉核对。"
+    },
+    {
+      "id": "icpc-2026-南昌",
+      "ranklist_url": "https://board.xcpcio.com/icpc/51st/nanchang?group=official",
+      "raw_source_urls": {
+        "config": "https://board-data.xcpcio.com/data/icpc/51st/nanchang/config.json",
+        "team": "https://board-data.xcpcio.com/data/icpc/51st/nanchang/team.json",
+        "run": "https://board-data.xcpcio.com/data/icpc/51st/nanchang/run.json"
+      },
+      "raw_source_sha256": {
+        "config": "ee256700f1827dc0d7cadb7e17ae00924340dc18666ec45e68ac3eb527199028",
+        "team": "af9f630d167e42eb272ca2e44ba72ea670bd686153a62405b804f4c5e8ea4167",
+        "run": "96cac558b9ba0f71fd4bad2bb05ef113371c32d3f28ae4a7cdbb6bf42de81bba"
+      },
+      "retrieved_at": "2026-12-21",
+      "anonymous_snapshot": "historical_standings/icpc2026nanchang.json",
+      "anonymous_snapshot_sha256": "ceaf7c6a07fb1cdc3459060cc251100edfbfef8b6083f5e067fc68af360df12e",
+      "scoring_note": "5556条完整赛时提交均为最终结果；417队含397正式队、20打星队。独立重放与xcpcboard逐队核对AC、题数、罚时、最后AC及奖牌，全部一致。评级仅使用397正式队，393队有AC，金银铜40/80/120队。",
+      "mapping_note": "按官方正式赛 A–M 题序收录；题名、题面及补题平台映射待核验。"
     }
   ]
 }

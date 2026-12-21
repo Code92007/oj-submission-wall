@@ -1,0 +1,5070 @@
+{
+  "schema": "regional-final-scoreboard-v1",
+  "contest_id": "icpc-2026-南昌",
+  "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "I",
+    "J",
+    "K",
+    "L",
+    "M"
+  ],
+  "source_name": "「华为杯」第 51 届 ICPC 国际大学生程序设计竞赛区域赛南昌站 - 正式赛",
+  "duration_seconds": 18000,
+  "medal_rule": "XCPCIO config.medal.official：金牌40枚、银牌80枚、铜牌120枚，累计至第40、120、240名，保留原榜并列规则。",
+  "medal_source_url": "https://board.xcpcio.com/icpc/51st/nanchang?group=official",
+  "source_sha256": {
+    "config": "ee256700f1827dc0d7cadb7e17ae00924340dc18666ec45e68ac3eb527199028",
+    "team": "af9f630d167e42eb272ca2e44ba72ea670bd686153a62405b804f4c5e8ea4167",
+    "run": "96cac558b9ba0f71fd4bad2bb05ef113371c32d3f28ae4a7cdbb6bf42de81bba"
+  },
+  "teams": [
+    {
+      "id": "1",
+      "official": true,
+      "solved": 9,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H",
+        "I",
+        "J",
+        "K",
+        "L",
+        "M"
+      ],
+      "penalty_seconds": 70620,
+      "medal": "gold"
+    },
+    {
+      "id": "2",
+      "official": false,
+      "solved": 9,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H",
+        "I",
+        "J",
+        "K",
+        "L",
+        "M"
+      ],
+      "penalty_seconds": 72480,
+      "medal": null
+    },
+    {
+      "id": "3",
+      "official": true,
+      "solved": 8,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H",
+        "I",
+        "J",
+        "L",
+        "M"
+      ],
+      "penalty_seconds": 57420,
+      "medal": "gold"
+    },
+    {
+      "id": "4",
+      "official": true,
+      "solved": 8,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H",
+        "I",
+        "J",
+        "L",
+        "M"
+      ],
+      "penalty_seconds": 63840,
+      "medal": "gold"
+    },
+    {
+      "id": "5",
+      "official": false,
+      "solved": 8,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H",
+        "I",
+        "J",
+        "L",
+        "M"
+      ],
+      "penalty_seconds": 65520,
+      "medal": null
+    },
+    {
+      "id": "6",
+      "official": true,
+      "solved": 8,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H",
+        "I",
+        "J",
+        "L",
+        "M"
+      ],
+      "penalty_seconds": 69120,
+      "medal": "gold"
+    },
+    {
+      "id": "7",
+      "official": true,
+      "solved": 7,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H",
+        "I",
+        "J",
+        "M"
+      ],
+      "penalty_seconds": 42060,
+      "medal": "gold"
+    },
+    {
+      "id": "8",
+      "official": true,
+      "solved": 7,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H",
+        "I",
+        "J",
+        "M"
+      ],
+      "penalty_seconds": 48600,
+      "medal": "gold"
+    },
+    {
+      "id": "9",
+      "official": true,
+      "solved": 7,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H",
+        "I",
+        "J",
+        "M"
+      ],
+      "penalty_seconds": 51720,
+      "medal": "gold"
+    },
+    {
+      "id": "10",
+      "official": true,
+      "solved": 7,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H",
+        "I",
+        "J",
+        "M"
+      ],
+      "penalty_seconds": 64680,
+      "medal": "gold"
+    },
+    {
+      "id": "11",
+      "official": true,
+      "solved": 7,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H",
+        "J",
+        "L",
+        "M"
+      ],
+      "penalty_seconds": 69180,
+      "medal": "gold"
+    },
+    {
+      "id": "12",
+      "official": false,
+      "solved": 7,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H",
+        "I",
+        "J",
+        "M"
+      ],
+      "penalty_seconds": 71460,
+      "medal": null
+    },
+    {
+      "id": "13",
+      "official": true,
+      "solved": 6,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H",
+        "J",
+        "M"
+      ],
+      "penalty_seconds": 33420,
+      "medal": "gold"
+    },
+    {
+      "id": "14",
+      "official": false,
+      "solved": 6,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H",
+        "J",
+        "M"
+      ],
+      "penalty_seconds": 35580,
+      "medal": null
+    },
+    {
+      "id": "15",
+      "official": true,
+      "solved": 6,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H",
+        "J",
+        "M"
+      ],
+      "penalty_seconds": 36840,
+      "medal": "gold"
+    },
+    {
+      "id": "16",
+      "official": true,
+      "solved": 6,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H",
+        "J",
+        "M"
+      ],
+      "penalty_seconds": 42360,
+      "medal": "gold"
+    },
+    {
+      "id": "17",
+      "official": true,
+      "solved": 6,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H",
+        "J",
+        "M"
+      ],
+      "penalty_seconds": 42900,
+      "medal": "gold"
+    },
+    {
+      "id": "18",
+      "official": true,
+      "solved": 6,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H",
+        "J",
+        "M"
+      ],
+      "penalty_seconds": 48660,
+      "medal": "gold"
+    },
+    {
+      "id": "19",
+      "official": true,
+      "solved": 6,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H",
+        "J",
+        "L"
+      ],
+      "penalty_seconds": 51960,
+      "medal": "gold"
+    },
+    {
+      "id": "20",
+      "official": true,
+      "solved": 6,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H",
+        "J",
+        "M"
+      ],
+      "penalty_seconds": 51960,
+      "medal": "gold"
+    },
+    {
+      "id": "21",
+      "official": false,
+      "solved": 6,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H",
+        "J",
+        "M"
+      ],
+      "penalty_seconds": 52560,
+      "medal": null
+    },
+    {
+      "id": "22",
+      "official": true,
+      "solved": 6,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H",
+        "J",
+        "M"
+      ],
+      "penalty_seconds": 53640,
+      "medal": "gold"
+    },
+    {
+      "id": "23",
+      "official": true,
+      "solved": 6,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H",
+        "J",
+        "M"
+      ],
+      "penalty_seconds": 56220,
+      "medal": "gold"
+    },
+    {
+      "id": "24",
+      "official": true,
+      "solved": 6,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H",
+        "J",
+        "K"
+      ],
+      "penalty_seconds": 58260,
+      "medal": "gold"
+    },
+    {
+      "id": "25",
+      "official": true,
+      "solved": 6,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H",
+        "J",
+        "M"
+      ],
+      "penalty_seconds": 58680,
+      "medal": "gold"
+    },
+    {
+      "id": "26",
+      "official": true,
+      "solved": 6,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H",
+        "J",
+        "M"
+      ],
+      "penalty_seconds": 62280,
+      "medal": "gold"
+    },
+    {
+      "id": "27",
+      "official": true,
+      "solved": 6,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H",
+        "I",
+        "J"
+      ],
+      "penalty_seconds": 72060,
+      "medal": "gold"
+    },
+    {
+      "id": "28",
+      "official": true,
+      "solved": 5,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H",
+        "J"
+      ],
+      "penalty_seconds": 22860,
+      "medal": "gold"
+    },
+    {
+      "id": "29",
+      "official": true,
+      "solved": 5,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H",
+        "J"
+      ],
+      "penalty_seconds": 23520,
+      "medal": "gold"
+    },
+    {
+      "id": "30",
+      "official": false,
+      "solved": 5,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H",
+        "J"
+      ],
+      "penalty_seconds": 25140,
+      "medal": null
+    },
+    {
+      "id": "31",
+      "official": true,
+      "solved": 5,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H",
+        "J"
+      ],
+      "penalty_seconds": 25380,
+      "medal": "gold"
+    },
+    {
+      "id": "32",
+      "official": true,
+      "solved": 5,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H",
+        "J"
+      ],
+      "penalty_seconds": 28260,
+      "medal": "gold"
+    },
+    {
+      "id": "33",
+      "official": true,
+      "solved": 5,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H",
+        "J"
+      ],
+      "penalty_seconds": 29580,
+      "medal": "gold"
+    },
+    {
+      "id": "34",
+      "official": false,
+      "solved": 5,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H",
+        "J"
+      ],
+      "penalty_seconds": 32100,
+      "medal": null
+    },
+    {
+      "id": "35",
+      "official": true,
+      "solved": 5,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H",
+        "J"
+      ],
+      "penalty_seconds": 32580,
+      "medal": "gold"
+    },
+    {
+      "id": "36",
+      "official": true,
+      "solved": 5,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H",
+        "M"
+      ],
+      "penalty_seconds": 32880,
+      "medal": "gold"
+    },
+    {
+      "id": "37",
+      "official": true,
+      "solved": 5,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H",
+        "J"
+      ],
+      "penalty_seconds": 33300,
+      "medal": "gold"
+    },
+    {
+      "id": "38",
+      "official": true,
+      "solved": 5,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H",
+        "J"
+      ],
+      "penalty_seconds": 35340,
+      "medal": "gold"
+    },
+    {
+      "id": "39",
+      "official": true,
+      "solved": 5,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H",
+        "J"
+      ],
+      "penalty_seconds": 36060,
+      "medal": "gold"
+    },
+    {
+      "id": "40",
+      "official": true,
+      "solved": 5,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H",
+        "J"
+      ],
+      "penalty_seconds": 36960,
+      "medal": "gold"
+    },
+    {
+      "id": "41",
+      "official": true,
+      "solved": 5,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H",
+        "J"
+      ],
+      "penalty_seconds": 37680,
+      "medal": "gold"
+    },
+    {
+      "id": "42",
+      "official": false,
+      "solved": 5,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H",
+        "J"
+      ],
+      "penalty_seconds": 38100,
+      "medal": null
+    },
+    {
+      "id": "43",
+      "official": true,
+      "solved": 5,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H",
+        "J"
+      ],
+      "penalty_seconds": 38940,
+      "medal": "gold"
+    },
+    {
+      "id": "44",
+      "official": true,
+      "solved": 5,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H",
+        "J"
+      ],
+      "penalty_seconds": 39600,
+      "medal": "gold"
+    },
+    {
+      "id": "45",
+      "official": true,
+      "solved": 5,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H",
+        "J"
+      ],
+      "penalty_seconds": 40500,
+      "medal": "gold"
+    },
+    {
+      "id": "46",
+      "official": true,
+      "solved": 5,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H",
+        "J"
+      ],
+      "penalty_seconds": 41340,
+      "medal": "gold"
+    },
+    {
+      "id": "47",
+      "official": true,
+      "solved": 5,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H",
+        "J"
+      ],
+      "penalty_seconds": 41940,
+      "medal": "gold"
+    },
+    {
+      "id": "48",
+      "official": true,
+      "solved": 5,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H",
+        "J"
+      ],
+      "penalty_seconds": 43440,
+      "medal": "gold"
+    },
+    {
+      "id": "49",
+      "official": true,
+      "solved": 5,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H",
+        "J"
+      ],
+      "penalty_seconds": 43500,
+      "medal": "silver"
+    },
+    {
+      "id": "50",
+      "official": true,
+      "solved": 5,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H",
+        "J"
+      ],
+      "penalty_seconds": 43620,
+      "medal": "silver"
+    },
+    {
+      "id": "51",
+      "official": false,
+      "solved": 5,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H",
+        "J"
+      ],
+      "penalty_seconds": 43860,
+      "medal": null
+    },
+    {
+      "id": "52",
+      "official": true,
+      "solved": 5,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H",
+        "J"
+      ],
+      "penalty_seconds": 44220,
+      "medal": "silver"
+    },
+    {
+      "id": "53",
+      "official": true,
+      "solved": 5,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H",
+        "J"
+      ],
+      "penalty_seconds": 44220,
+      "medal": "silver"
+    },
+    {
+      "id": "54",
+      "official": true,
+      "solved": 5,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H",
+        "J"
+      ],
+      "penalty_seconds": 44220,
+      "medal": "silver"
+    },
+    {
+      "id": "55",
+      "official": true,
+      "solved": 5,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H",
+        "J"
+      ],
+      "penalty_seconds": 44280,
+      "medal": "silver"
+    },
+    {
+      "id": "56",
+      "official": true,
+      "solved": 5,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H",
+        "J"
+      ],
+      "penalty_seconds": 44460,
+      "medal": "silver"
+    },
+    {
+      "id": "57",
+      "official": true,
+      "solved": 5,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H",
+        "J"
+      ],
+      "penalty_seconds": 45060,
+      "medal": "silver"
+    },
+    {
+      "id": "58",
+      "official": true,
+      "solved": 5,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H",
+        "J"
+      ],
+      "penalty_seconds": 45420,
+      "medal": "silver"
+    },
+    {
+      "id": "59",
+      "official": true,
+      "solved": 5,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H",
+        "J"
+      ],
+      "penalty_seconds": 45660,
+      "medal": "silver"
+    },
+    {
+      "id": "60",
+      "official": true,
+      "solved": 5,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H",
+        "J"
+      ],
+      "penalty_seconds": 47220,
+      "medal": "silver"
+    },
+    {
+      "id": "61",
+      "official": true,
+      "solved": 5,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H",
+        "J"
+      ],
+      "penalty_seconds": 48420,
+      "medal": "silver"
+    },
+    {
+      "id": "62",
+      "official": true,
+      "solved": 5,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H",
+        "J"
+      ],
+      "penalty_seconds": 48420,
+      "medal": "silver"
+    },
+    {
+      "id": "63",
+      "official": true,
+      "solved": 5,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H",
+        "J"
+      ],
+      "penalty_seconds": 48600,
+      "medal": "silver"
+    },
+    {
+      "id": "64",
+      "official": true,
+      "solved": 5,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H",
+        "J"
+      ],
+      "penalty_seconds": 49260,
+      "medal": "silver"
+    },
+    {
+      "id": "65",
+      "official": true,
+      "solved": 5,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H",
+        "J"
+      ],
+      "penalty_seconds": 50100,
+      "medal": "silver"
+    },
+    {
+      "id": "66",
+      "official": true,
+      "solved": 5,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H",
+        "J"
+      ],
+      "penalty_seconds": 51540,
+      "medal": "silver"
+    },
+    {
+      "id": "67",
+      "official": true,
+      "solved": 5,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H",
+        "J"
+      ],
+      "penalty_seconds": 52980,
+      "medal": "silver"
+    },
+    {
+      "id": "68",
+      "official": true,
+      "solved": 5,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H",
+        "J"
+      ],
+      "penalty_seconds": 53520,
+      "medal": "silver"
+    },
+    {
+      "id": "69",
+      "official": false,
+      "solved": 5,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H",
+        "J"
+      ],
+      "penalty_seconds": 54480,
+      "medal": null
+    },
+    {
+      "id": "70",
+      "official": true,
+      "solved": 5,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H",
+        "J"
+      ],
+      "penalty_seconds": 56700,
+      "medal": "silver"
+    },
+    {
+      "id": "71",
+      "official": false,
+      "solved": 5,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H",
+        "J"
+      ],
+      "penalty_seconds": 57660,
+      "medal": null
+    },
+    {
+      "id": "72",
+      "official": true,
+      "solved": 5,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H",
+        "J"
+      ],
+      "penalty_seconds": 58200,
+      "medal": "silver"
+    },
+    {
+      "id": "73",
+      "official": true,
+      "solved": 5,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H",
+        "J"
+      ],
+      "penalty_seconds": 58380,
+      "medal": "silver"
+    },
+    {
+      "id": "74",
+      "official": true,
+      "solved": 5,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H",
+        "J"
+      ],
+      "penalty_seconds": 58740,
+      "medal": "silver"
+    },
+    {
+      "id": "75",
+      "official": true,
+      "solved": 5,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H",
+        "J"
+      ],
+      "penalty_seconds": 58800,
+      "medal": "silver"
+    },
+    {
+      "id": "76",
+      "official": true,
+      "solved": 5,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H",
+        "J"
+      ],
+      "penalty_seconds": 59160,
+      "medal": "silver"
+    },
+    {
+      "id": "77",
+      "official": true,
+      "solved": 5,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H",
+        "J"
+      ],
+      "penalty_seconds": 59760,
+      "medal": "silver"
+    },
+    {
+      "id": "78",
+      "official": true,
+      "solved": 5,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H",
+        "J"
+      ],
+      "penalty_seconds": 60180,
+      "medal": "silver"
+    },
+    {
+      "id": "79",
+      "official": true,
+      "solved": 5,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H",
+        "J"
+      ],
+      "penalty_seconds": 63420,
+      "medal": "silver"
+    },
+    {
+      "id": "80",
+      "official": true,
+      "solved": 5,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H",
+        "J"
+      ],
+      "penalty_seconds": 70200,
+      "medal": "silver"
+    },
+    {
+      "id": "81",
+      "official": true,
+      "solved": 5,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H",
+        "J"
+      ],
+      "penalty_seconds": 71820,
+      "medal": "silver"
+    },
+    {
+      "id": "82",
+      "official": true,
+      "solved": 4,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H"
+      ],
+      "penalty_seconds": 20040,
+      "medal": "silver"
+    },
+    {
+      "id": "83",
+      "official": true,
+      "solved": 4,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H"
+      ],
+      "penalty_seconds": 22800,
+      "medal": "silver"
+    },
+    {
+      "id": "84",
+      "official": true,
+      "solved": 4,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H"
+      ],
+      "penalty_seconds": 22920,
+      "medal": "silver"
+    },
+    {
+      "id": "85",
+      "official": true,
+      "solved": 4,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "J"
+      ],
+      "penalty_seconds": 24720,
+      "medal": "silver"
+    },
+    {
+      "id": "86",
+      "official": true,
+      "solved": 4,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H"
+      ],
+      "penalty_seconds": 25440,
+      "medal": "silver"
+    },
+    {
+      "id": "87",
+      "official": true,
+      "solved": 4,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H"
+      ],
+      "penalty_seconds": 25620,
+      "medal": "silver"
+    },
+    {
+      "id": "88",
+      "official": true,
+      "solved": 4,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H"
+      ],
+      "penalty_seconds": 25680,
+      "medal": "silver"
+    },
+    {
+      "id": "89",
+      "official": true,
+      "solved": 4,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H"
+      ],
+      "penalty_seconds": 26280,
+      "medal": "silver"
+    },
+    {
+      "id": "90",
+      "official": true,
+      "solved": 4,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H"
+      ],
+      "penalty_seconds": 26760,
+      "medal": "silver"
+    },
+    {
+      "id": "91",
+      "official": true,
+      "solved": 4,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H"
+      ],
+      "penalty_seconds": 28200,
+      "medal": "silver"
+    },
+    {
+      "id": "92",
+      "official": true,
+      "solved": 4,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H"
+      ],
+      "penalty_seconds": 28380,
+      "medal": "silver"
+    },
+    {
+      "id": "93",
+      "official": true,
+      "solved": 4,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H"
+      ],
+      "penalty_seconds": 28620,
+      "medal": "silver"
+    },
+    {
+      "id": "94",
+      "official": true,
+      "solved": 4,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H"
+      ],
+      "penalty_seconds": 29280,
+      "medal": "silver"
+    },
+    {
+      "id": "95",
+      "official": true,
+      "solved": 4,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H"
+      ],
+      "penalty_seconds": 29880,
+      "medal": "silver"
+    },
+    {
+      "id": "96",
+      "official": true,
+      "solved": 4,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H"
+      ],
+      "penalty_seconds": 30000,
+      "medal": "silver"
+    },
+    {
+      "id": "97",
+      "official": false,
+      "solved": 4,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H"
+      ],
+      "penalty_seconds": 30000,
+      "medal": null
+    },
+    {
+      "id": "98",
+      "official": false,
+      "solved": 4,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H"
+      ],
+      "penalty_seconds": 31200,
+      "medal": null
+    },
+    {
+      "id": "99",
+      "official": false,
+      "solved": 4,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H"
+      ],
+      "penalty_seconds": 32460,
+      "medal": null
+    },
+    {
+      "id": "100",
+      "official": true,
+      "solved": 4,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H"
+      ],
+      "penalty_seconds": 32700,
+      "medal": "silver"
+    },
+    {
+      "id": "101",
+      "official": true,
+      "solved": 4,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H"
+      ],
+      "penalty_seconds": 32700,
+      "medal": "silver"
+    },
+    {
+      "id": "102",
+      "official": true,
+      "solved": 4,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H"
+      ],
+      "penalty_seconds": 32700,
+      "medal": "silver"
+    },
+    {
+      "id": "103",
+      "official": true,
+      "solved": 4,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H"
+      ],
+      "penalty_seconds": 32760,
+      "medal": "silver"
+    },
+    {
+      "id": "104",
+      "official": true,
+      "solved": 4,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "J"
+      ],
+      "penalty_seconds": 32820,
+      "medal": "silver"
+    },
+    {
+      "id": "105",
+      "official": true,
+      "solved": 4,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H"
+      ],
+      "penalty_seconds": 32820,
+      "medal": "silver"
+    },
+    {
+      "id": "106",
+      "official": true,
+      "solved": 4,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H"
+      ],
+      "penalty_seconds": 32880,
+      "medal": "silver"
+    },
+    {
+      "id": "107",
+      "official": true,
+      "solved": 4,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H"
+      ],
+      "penalty_seconds": 33180,
+      "medal": "silver"
+    },
+    {
+      "id": "108",
+      "official": true,
+      "solved": 4,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H"
+      ],
+      "penalty_seconds": 33600,
+      "medal": "silver"
+    },
+    {
+      "id": "109",
+      "official": true,
+      "solved": 4,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "J"
+      ],
+      "penalty_seconds": 33660,
+      "medal": "silver"
+    },
+    {
+      "id": "110",
+      "official": true,
+      "solved": 4,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H"
+      ],
+      "penalty_seconds": 33780,
+      "medal": "silver"
+    },
+    {
+      "id": "111",
+      "official": true,
+      "solved": 4,
+      "accepted": [
+        "C",
+        "G",
+        "H",
+        "J"
+      ],
+      "penalty_seconds": 34020,
+      "medal": "silver"
+    },
+    {
+      "id": "112",
+      "official": true,
+      "solved": 4,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H"
+      ],
+      "penalty_seconds": 34020,
+      "medal": "silver"
+    },
+    {
+      "id": "113",
+      "official": true,
+      "solved": 4,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H"
+      ],
+      "penalty_seconds": 34680,
+      "medal": "silver"
+    },
+    {
+      "id": "114",
+      "official": true,
+      "solved": 4,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H"
+      ],
+      "penalty_seconds": 35280,
+      "medal": "silver"
+    },
+    {
+      "id": "115",
+      "official": true,
+      "solved": 4,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H"
+      ],
+      "penalty_seconds": 35340,
+      "medal": "silver"
+    },
+    {
+      "id": "116",
+      "official": true,
+      "solved": 4,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H"
+      ],
+      "penalty_seconds": 35400,
+      "medal": "silver"
+    },
+    {
+      "id": "117",
+      "official": true,
+      "solved": 4,
+      "accepted": [
+        "C",
+        "G",
+        "H",
+        "J"
+      ],
+      "penalty_seconds": 35580,
+      "medal": "silver"
+    },
+    {
+      "id": "118",
+      "official": true,
+      "solved": 4,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H"
+      ],
+      "penalty_seconds": 35760,
+      "medal": "silver"
+    },
+    {
+      "id": "119",
+      "official": true,
+      "solved": 4,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H"
+      ],
+      "penalty_seconds": 35940,
+      "medal": "silver"
+    },
+    {
+      "id": "120",
+      "official": true,
+      "solved": 4,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H"
+      ],
+      "penalty_seconds": 36120,
+      "medal": "silver"
+    },
+    {
+      "id": "121",
+      "official": true,
+      "solved": 4,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H"
+      ],
+      "penalty_seconds": 36180,
+      "medal": "silver"
+    },
+    {
+      "id": "122",
+      "official": true,
+      "solved": 4,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H"
+      ],
+      "penalty_seconds": 37200,
+      "medal": "silver"
+    },
+    {
+      "id": "123",
+      "official": true,
+      "solved": 4,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H"
+      ],
+      "penalty_seconds": 37500,
+      "medal": "silver"
+    },
+    {
+      "id": "124",
+      "official": true,
+      "solved": 4,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "M"
+      ],
+      "penalty_seconds": 37560,
+      "medal": "silver"
+    },
+    {
+      "id": "125",
+      "official": true,
+      "solved": 4,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H"
+      ],
+      "penalty_seconds": 37680,
+      "medal": "silver"
+    },
+    {
+      "id": "126",
+      "official": true,
+      "solved": 4,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "J"
+      ],
+      "penalty_seconds": 37860,
+      "medal": "silver"
+    },
+    {
+      "id": "127",
+      "official": true,
+      "solved": 4,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H"
+      ],
+      "penalty_seconds": 38040,
+      "medal": "silver"
+    },
+    {
+      "id": "128",
+      "official": true,
+      "solved": 4,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H"
+      ],
+      "penalty_seconds": 39300,
+      "medal": "silver"
+    },
+    {
+      "id": "129",
+      "official": true,
+      "solved": 4,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H"
+      ],
+      "penalty_seconds": 40140,
+      "medal": "silver"
+    },
+    {
+      "id": "130",
+      "official": true,
+      "solved": 4,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H"
+      ],
+      "penalty_seconds": 40440,
+      "medal": "silver"
+    },
+    {
+      "id": "131",
+      "official": true,
+      "solved": 4,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H"
+      ],
+      "penalty_seconds": 40620,
+      "medal": "silver"
+    },
+    {
+      "id": "132",
+      "official": true,
+      "solved": 4,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H"
+      ],
+      "penalty_seconds": 40740,
+      "medal": "silver"
+    },
+    {
+      "id": "133",
+      "official": true,
+      "solved": 4,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H"
+      ],
+      "penalty_seconds": 41280,
+      "medal": "silver"
+    },
+    {
+      "id": "134",
+      "official": true,
+      "solved": 4,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "J"
+      ],
+      "penalty_seconds": 41400,
+      "medal": "silver"
+    },
+    {
+      "id": "135",
+      "official": true,
+      "solved": 4,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H"
+      ],
+      "penalty_seconds": 41460,
+      "medal": "bronze"
+    },
+    {
+      "id": "136",
+      "official": true,
+      "solved": 4,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H"
+      ],
+      "penalty_seconds": 41520,
+      "medal": "bronze"
+    },
+    {
+      "id": "137",
+      "official": true,
+      "solved": 4,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H"
+      ],
+      "penalty_seconds": 41940,
+      "medal": "bronze"
+    },
+    {
+      "id": "138",
+      "official": true,
+      "solved": 4,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "J"
+      ],
+      "penalty_seconds": 42480,
+      "medal": "bronze"
+    },
+    {
+      "id": "139",
+      "official": true,
+      "solved": 4,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H"
+      ],
+      "penalty_seconds": 42900,
+      "medal": "bronze"
+    },
+    {
+      "id": "140",
+      "official": true,
+      "solved": 4,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H"
+      ],
+      "penalty_seconds": 42900,
+      "medal": "bronze"
+    },
+    {
+      "id": "141",
+      "official": true,
+      "solved": 4,
+      "accepted": [
+        "C",
+        "G",
+        "H",
+        "J"
+      ],
+      "penalty_seconds": 43680,
+      "medal": "bronze"
+    },
+    {
+      "id": "142",
+      "official": true,
+      "solved": 4,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H"
+      ],
+      "penalty_seconds": 46560,
+      "medal": "bronze"
+    },
+    {
+      "id": "143",
+      "official": true,
+      "solved": 4,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H"
+      ],
+      "penalty_seconds": 48960,
+      "medal": "bronze"
+    },
+    {
+      "id": "144",
+      "official": true,
+      "solved": 4,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H"
+      ],
+      "penalty_seconds": 49980,
+      "medal": "bronze"
+    },
+    {
+      "id": "145",
+      "official": false,
+      "solved": 4,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H"
+      ],
+      "penalty_seconds": 51720,
+      "medal": null
+    },
+    {
+      "id": "146",
+      "official": true,
+      "solved": 4,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H"
+      ],
+      "penalty_seconds": 53160,
+      "medal": "bronze"
+    },
+    {
+      "id": "147",
+      "official": true,
+      "solved": 4,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H"
+      ],
+      "penalty_seconds": 53940,
+      "medal": "bronze"
+    },
+    {
+      "id": "148",
+      "official": true,
+      "solved": 4,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "J"
+      ],
+      "penalty_seconds": 57300,
+      "medal": "bronze"
+    },
+    {
+      "id": "149",
+      "official": true,
+      "solved": 4,
+      "accepted": [
+        "C",
+        "D",
+        "G",
+        "H"
+      ],
+      "penalty_seconds": 60360,
+      "medal": "bronze"
+    },
+    {
+      "id": "150",
+      "official": true,
+      "solved": 3,
+      "accepted": [
+        "C",
+        "G",
+        "H"
+      ],
+      "penalty_seconds": 10980,
+      "medal": "bronze"
+    },
+    {
+      "id": "151",
+      "official": true,
+      "solved": 3,
+      "accepted": [
+        "C",
+        "G",
+        "H"
+      ],
+      "penalty_seconds": 12360,
+      "medal": "bronze"
+    },
+    {
+      "id": "152",
+      "official": true,
+      "solved": 3,
+      "accepted": [
+        "C",
+        "G",
+        "H"
+      ],
+      "penalty_seconds": 12780,
+      "medal": "bronze"
+    },
+    {
+      "id": "153",
+      "official": true,
+      "solved": 3,
+      "accepted": [
+        "C",
+        "D",
+        "G"
+      ],
+      "penalty_seconds": 13200,
+      "medal": "bronze"
+    },
+    {
+      "id": "154",
+      "official": true,
+      "solved": 3,
+      "accepted": [
+        "C",
+        "G",
+        "H"
+      ],
+      "penalty_seconds": 15900,
+      "medal": "bronze"
+    },
+    {
+      "id": "155",
+      "official": true,
+      "solved": 3,
+      "accepted": [
+        "C",
+        "D",
+        "G"
+      ],
+      "penalty_seconds": 16740,
+      "medal": "bronze"
+    },
+    {
+      "id": "156",
+      "official": true,
+      "solved": 3,
+      "accepted": [
+        "C",
+        "G",
+        "H"
+      ],
+      "penalty_seconds": 17460,
+      "medal": "bronze"
+    },
+    {
+      "id": "157",
+      "official": true,
+      "solved": 3,
+      "accepted": [
+        "C",
+        "D",
+        "G"
+      ],
+      "penalty_seconds": 17580,
+      "medal": "bronze"
+    },
+    {
+      "id": "158",
+      "official": true,
+      "solved": 3,
+      "accepted": [
+        "C",
+        "G",
+        "H"
+      ],
+      "penalty_seconds": 17580,
+      "medal": "bronze"
+    },
+    {
+      "id": "159",
+      "official": true,
+      "solved": 3,
+      "accepted": [
+        "C",
+        "D",
+        "G"
+      ],
+      "penalty_seconds": 17640,
+      "medal": "bronze"
+    },
+    {
+      "id": "160",
+      "official": true,
+      "solved": 3,
+      "accepted": [
+        "C",
+        "D",
+        "G"
+      ],
+      "penalty_seconds": 17820,
+      "medal": "bronze"
+    },
+    {
+      "id": "161",
+      "official": true,
+      "solved": 3,
+      "accepted": [
+        "C",
+        "D",
+        "G"
+      ],
+      "penalty_seconds": 18480,
+      "medal": "bronze"
+    },
+    {
+      "id": "162",
+      "official": true,
+      "solved": 3,
+      "accepted": [
+        "C",
+        "G",
+        "H"
+      ],
+      "penalty_seconds": 18660,
+      "medal": "bronze"
+    },
+    {
+      "id": "163",
+      "official": false,
+      "solved": 3,
+      "accepted": [
+        "C",
+        "D",
+        "G"
+      ],
+      "penalty_seconds": 18780,
+      "medal": null
+    },
+    {
+      "id": "164",
+      "official": true,
+      "solved": 3,
+      "accepted": [
+        "C",
+        "G",
+        "H"
+      ],
+      "penalty_seconds": 19500,
+      "medal": "bronze"
+    },
+    {
+      "id": "165",
+      "official": true,
+      "solved": 3,
+      "accepted": [
+        "C",
+        "D",
+        "G"
+      ],
+      "penalty_seconds": 19800,
+      "medal": "bronze"
+    },
+    {
+      "id": "166",
+      "official": true,
+      "solved": 3,
+      "accepted": [
+        "C",
+        "D",
+        "G"
+      ],
+      "penalty_seconds": 19800,
+      "medal": "bronze"
+    },
+    {
+      "id": "167",
+      "official": true,
+      "solved": 3,
+      "accepted": [
+        "C",
+        "G",
+        "H"
+      ],
+      "penalty_seconds": 20040,
+      "medal": "bronze"
+    },
+    {
+      "id": "168",
+      "official": true,
+      "solved": 3,
+      "accepted": [
+        "C",
+        "D",
+        "G"
+      ],
+      "penalty_seconds": 20220,
+      "medal": "bronze"
+    },
+    {
+      "id": "169",
+      "official": true,
+      "solved": 3,
+      "accepted": [
+        "C",
+        "D",
+        "G"
+      ],
+      "penalty_seconds": 20760,
+      "medal": "bronze"
+    },
+    {
+      "id": "170",
+      "official": true,
+      "solved": 3,
+      "accepted": [
+        "C",
+        "D",
+        "G"
+      ],
+      "penalty_seconds": 21120,
+      "medal": "bronze"
+    },
+    {
+      "id": "171",
+      "official": true,
+      "solved": 3,
+      "accepted": [
+        "C",
+        "D",
+        "G"
+      ],
+      "penalty_seconds": 21540,
+      "medal": "bronze"
+    },
+    {
+      "id": "172",
+      "official": true,
+      "solved": 3,
+      "accepted": [
+        "C",
+        "D",
+        "G"
+      ],
+      "penalty_seconds": 22260,
+      "medal": "bronze"
+    },
+    {
+      "id": "173",
+      "official": true,
+      "solved": 3,
+      "accepted": [
+        "C",
+        "G",
+        "H"
+      ],
+      "penalty_seconds": 22440,
+      "medal": "bronze"
+    },
+    {
+      "id": "174",
+      "official": true,
+      "solved": 3,
+      "accepted": [
+        "C",
+        "G",
+        "H"
+      ],
+      "penalty_seconds": 22440,
+      "medal": "bronze"
+    },
+    {
+      "id": "175",
+      "official": true,
+      "solved": 3,
+      "accepted": [
+        "C",
+        "D",
+        "G"
+      ],
+      "penalty_seconds": 22980,
+      "medal": "bronze"
+    },
+    {
+      "id": "176",
+      "official": true,
+      "solved": 3,
+      "accepted": [
+        "C",
+        "D",
+        "G"
+      ],
+      "penalty_seconds": 23100,
+      "medal": "bronze"
+    },
+    {
+      "id": "177",
+      "official": true,
+      "solved": 3,
+      "accepted": [
+        "C",
+        "D",
+        "G"
+      ],
+      "penalty_seconds": 23340,
+      "medal": "bronze"
+    },
+    {
+      "id": "178",
+      "official": true,
+      "solved": 3,
+      "accepted": [
+        "C",
+        "D",
+        "G"
+      ],
+      "penalty_seconds": 23820,
+      "medal": "bronze"
+    },
+    {
+      "id": "179",
+      "official": true,
+      "solved": 3,
+      "accepted": [
+        "C",
+        "G",
+        "H"
+      ],
+      "penalty_seconds": 24660,
+      "medal": "bronze"
+    },
+    {
+      "id": "180",
+      "official": true,
+      "solved": 3,
+      "accepted": [
+        "C",
+        "G",
+        "H"
+      ],
+      "penalty_seconds": 25080,
+      "medal": "bronze"
+    },
+    {
+      "id": "181",
+      "official": true,
+      "solved": 3,
+      "accepted": [
+        "C",
+        "D",
+        "G"
+      ],
+      "penalty_seconds": 25140,
+      "medal": "bronze"
+    },
+    {
+      "id": "182",
+      "official": true,
+      "solved": 3,
+      "accepted": [
+        "C",
+        "D",
+        "G"
+      ],
+      "penalty_seconds": 25140,
+      "medal": "bronze"
+    },
+    {
+      "id": "183",
+      "official": true,
+      "solved": 3,
+      "accepted": [
+        "C",
+        "D",
+        "G"
+      ],
+      "penalty_seconds": 25140,
+      "medal": "bronze"
+    },
+    {
+      "id": "184",
+      "official": true,
+      "solved": 3,
+      "accepted": [
+        "C",
+        "G",
+        "H"
+      ],
+      "penalty_seconds": 25680,
+      "medal": "bronze"
+    },
+    {
+      "id": "185",
+      "official": true,
+      "solved": 3,
+      "accepted": [
+        "C",
+        "D",
+        "G"
+      ],
+      "penalty_seconds": 25800,
+      "medal": "bronze"
+    },
+    {
+      "id": "186",
+      "official": true,
+      "solved": 3,
+      "accepted": [
+        "C",
+        "G",
+        "H"
+      ],
+      "penalty_seconds": 25800,
+      "medal": "bronze"
+    },
+    {
+      "id": "187",
+      "official": true,
+      "solved": 3,
+      "accepted": [
+        "C",
+        "D",
+        "G"
+      ],
+      "penalty_seconds": 25920,
+      "medal": "bronze"
+    },
+    {
+      "id": "188",
+      "official": true,
+      "solved": 3,
+      "accepted": [
+        "C",
+        "D",
+        "G"
+      ],
+      "penalty_seconds": 26100,
+      "medal": "bronze"
+    },
+    {
+      "id": "189",
+      "official": true,
+      "solved": 3,
+      "accepted": [
+        "C",
+        "G",
+        "H"
+      ],
+      "penalty_seconds": 26400,
+      "medal": "bronze"
+    },
+    {
+      "id": "190",
+      "official": true,
+      "solved": 3,
+      "accepted": [
+        "C",
+        "G",
+        "H"
+      ],
+      "penalty_seconds": 26460,
+      "medal": "bronze"
+    },
+    {
+      "id": "191",
+      "official": true,
+      "solved": 3,
+      "accepted": [
+        "C",
+        "D",
+        "G"
+      ],
+      "penalty_seconds": 26640,
+      "medal": "bronze"
+    },
+    {
+      "id": "192",
+      "official": true,
+      "solved": 3,
+      "accepted": [
+        "C",
+        "D",
+        "G"
+      ],
+      "penalty_seconds": 27480,
+      "medal": "bronze"
+    },
+    {
+      "id": "193",
+      "official": true,
+      "solved": 3,
+      "accepted": [
+        "C",
+        "D",
+        "G"
+      ],
+      "penalty_seconds": 27780,
+      "medal": "bronze"
+    },
+    {
+      "id": "194",
+      "official": true,
+      "solved": 3,
+      "accepted": [
+        "C",
+        "D",
+        "G"
+      ],
+      "penalty_seconds": 27900,
+      "medal": "bronze"
+    },
+    {
+      "id": "195",
+      "official": true,
+      "solved": 3,
+      "accepted": [
+        "C",
+        "D",
+        "G"
+      ],
+      "penalty_seconds": 27900,
+      "medal": "bronze"
+    },
+    {
+      "id": "196",
+      "official": true,
+      "solved": 3,
+      "accepted": [
+        "C",
+        "G",
+        "H"
+      ],
+      "penalty_seconds": 28140,
+      "medal": "bronze"
+    },
+    {
+      "id": "197",
+      "official": true,
+      "solved": 3,
+      "accepted": [
+        "C",
+        "D",
+        "G"
+      ],
+      "penalty_seconds": 28320,
+      "medal": "bronze"
+    },
+    {
+      "id": "198",
+      "official": true,
+      "solved": 3,
+      "accepted": [
+        "C",
+        "G",
+        "H"
+      ],
+      "penalty_seconds": 28740,
+      "medal": "bronze"
+    },
+    {
+      "id": "199",
+      "official": true,
+      "solved": 3,
+      "accepted": [
+        "C",
+        "G",
+        "H"
+      ],
+      "penalty_seconds": 29040,
+      "medal": "bronze"
+    },
+    {
+      "id": "200",
+      "official": true,
+      "solved": 3,
+      "accepted": [
+        "C",
+        "G",
+        "H"
+      ],
+      "penalty_seconds": 29040,
+      "medal": "bronze"
+    },
+    {
+      "id": "201",
+      "official": true,
+      "solved": 3,
+      "accepted": [
+        "C",
+        "G",
+        "H"
+      ],
+      "penalty_seconds": 29160,
+      "medal": "bronze"
+    },
+    {
+      "id": "202",
+      "official": true,
+      "solved": 3,
+      "accepted": [
+        "C",
+        "D",
+        "G"
+      ],
+      "penalty_seconds": 29160,
+      "medal": "bronze"
+    },
+    {
+      "id": "203",
+      "official": true,
+      "solved": 3,
+      "accepted": [
+        "C",
+        "D",
+        "G"
+      ],
+      "penalty_seconds": 29340,
+      "medal": "bronze"
+    },
+    {
+      "id": "204",
+      "official": true,
+      "solved": 3,
+      "accepted": [
+        "C",
+        "D",
+        "G"
+      ],
+      "penalty_seconds": 29640,
+      "medal": "bronze"
+    },
+    {
+      "id": "205",
+      "official": true,
+      "solved": 3,
+      "accepted": [
+        "C",
+        "D",
+        "G"
+      ],
+      "penalty_seconds": 30120,
+      "medal": "bronze"
+    },
+    {
+      "id": "206",
+      "official": true,
+      "solved": 3,
+      "accepted": [
+        "C",
+        "D",
+        "G"
+      ],
+      "penalty_seconds": 30180,
+      "medal": "bronze"
+    },
+    {
+      "id": "207",
+      "official": true,
+      "solved": 3,
+      "accepted": [
+        "C",
+        "D",
+        "G"
+      ],
+      "penalty_seconds": 30180,
+      "medal": "bronze"
+    },
+    {
+      "id": "208",
+      "official": true,
+      "solved": 3,
+      "accepted": [
+        "C",
+        "D",
+        "G"
+      ],
+      "penalty_seconds": 30720,
+      "medal": "bronze"
+    },
+    {
+      "id": "209",
+      "official": true,
+      "solved": 3,
+      "accepted": [
+        "C",
+        "D",
+        "G"
+      ],
+      "penalty_seconds": 32280,
+      "medal": "bronze"
+    },
+    {
+      "id": "210",
+      "official": true,
+      "solved": 3,
+      "accepted": [
+        "C",
+        "G",
+        "H"
+      ],
+      "penalty_seconds": 32340,
+      "medal": "bronze"
+    },
+    {
+      "id": "211",
+      "official": true,
+      "solved": 3,
+      "accepted": [
+        "C",
+        "D",
+        "G"
+      ],
+      "penalty_seconds": 32760,
+      "medal": "bronze"
+    },
+    {
+      "id": "212",
+      "official": true,
+      "solved": 3,
+      "accepted": [
+        "C",
+        "D",
+        "G"
+      ],
+      "penalty_seconds": 32940,
+      "medal": "bronze"
+    },
+    {
+      "id": "213",
+      "official": true,
+      "solved": 3,
+      "accepted": [
+        "C",
+        "D",
+        "G"
+      ],
+      "penalty_seconds": 33000,
+      "medal": "bronze"
+    },
+    {
+      "id": "214",
+      "official": true,
+      "solved": 3,
+      "accepted": [
+        "C",
+        "D",
+        "G"
+      ],
+      "penalty_seconds": 33000,
+      "medal": "bronze"
+    },
+    {
+      "id": "215",
+      "official": true,
+      "solved": 3,
+      "accepted": [
+        "C",
+        "D",
+        "G"
+      ],
+      "penalty_seconds": 33240,
+      "medal": "bronze"
+    },
+    {
+      "id": "216",
+      "official": true,
+      "solved": 3,
+      "accepted": [
+        "C",
+        "D",
+        "G"
+      ],
+      "penalty_seconds": 33960,
+      "medal": "bronze"
+    },
+    {
+      "id": "217",
+      "official": true,
+      "solved": 3,
+      "accepted": [
+        "C",
+        "D",
+        "G"
+      ],
+      "penalty_seconds": 34320,
+      "medal": "bronze"
+    },
+    {
+      "id": "218",
+      "official": true,
+      "solved": 3,
+      "accepted": [
+        "C",
+        "D",
+        "G"
+      ],
+      "penalty_seconds": 34740,
+      "medal": "bronze"
+    },
+    {
+      "id": "219",
+      "official": true,
+      "solved": 3,
+      "accepted": [
+        "C",
+        "D",
+        "G"
+      ],
+      "penalty_seconds": 35220,
+      "medal": "bronze"
+    },
+    {
+      "id": "220",
+      "official": true,
+      "solved": 3,
+      "accepted": [
+        "C",
+        "D",
+        "G"
+      ],
+      "penalty_seconds": 35280,
+      "medal": "bronze"
+    },
+    {
+      "id": "221",
+      "official": true,
+      "solved": 3,
+      "accepted": [
+        "C",
+        "D",
+        "G"
+      ],
+      "penalty_seconds": 35880,
+      "medal": "bronze"
+    },
+    {
+      "id": "222",
+      "official": true,
+      "solved": 3,
+      "accepted": [
+        "C",
+        "D",
+        "G"
+      ],
+      "penalty_seconds": 37200,
+      "medal": "bronze"
+    },
+    {
+      "id": "223",
+      "official": true,
+      "solved": 3,
+      "accepted": [
+        "C",
+        "D",
+        "G"
+      ],
+      "penalty_seconds": 37860,
+      "medal": "bronze"
+    },
+    {
+      "id": "224",
+      "official": true,
+      "solved": 3,
+      "accepted": [
+        "C",
+        "G",
+        "J"
+      ],
+      "penalty_seconds": 40500,
+      "medal": "bronze"
+    },
+    {
+      "id": "225",
+      "official": true,
+      "solved": 3,
+      "accepted": [
+        "C",
+        "D",
+        "G"
+      ],
+      "penalty_seconds": 41700,
+      "medal": "bronze"
+    },
+    {
+      "id": "226",
+      "official": true,
+      "solved": 3,
+      "accepted": [
+        "C",
+        "D",
+        "G"
+      ],
+      "penalty_seconds": 42420,
+      "medal": "bronze"
+    },
+    {
+      "id": "227",
+      "official": true,
+      "solved": 3,
+      "accepted": [
+        "C",
+        "D",
+        "G"
+      ],
+      "penalty_seconds": 42420,
+      "medal": "bronze"
+    },
+    {
+      "id": "228",
+      "official": true,
+      "solved": 3,
+      "accepted": [
+        "C",
+        "D",
+        "G"
+      ],
+      "penalty_seconds": 51120,
+      "medal": "bronze"
+    },
+    {
+      "id": "229",
+      "official": true,
+      "solved": 3,
+      "accepted": [
+        "C",
+        "G",
+        "H"
+      ],
+      "penalty_seconds": 53580,
+      "medal": "bronze"
+    },
+    {
+      "id": "230",
+      "official": true,
+      "solved": 3,
+      "accepted": [
+        "C",
+        "D",
+        "G"
+      ],
+      "penalty_seconds": 67800,
+      "medal": "bronze"
+    },
+    {
+      "id": "231",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 4020,
+      "medal": "bronze"
+    },
+    {
+      "id": "232",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 4500,
+      "medal": "bronze"
+    },
+    {
+      "id": "233",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 4800,
+      "medal": "bronze"
+    },
+    {
+      "id": "234",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 5220,
+      "medal": "bronze"
+    },
+    {
+      "id": "235",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 5460,
+      "medal": "bronze"
+    },
+    {
+      "id": "236",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 5580,
+      "medal": "bronze"
+    },
+    {
+      "id": "237",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 5640,
+      "medal": "bronze"
+    },
+    {
+      "id": "238",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 5940,
+      "medal": "bronze"
+    },
+    {
+      "id": "239",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 6000,
+      "medal": "bronze"
+    },
+    {
+      "id": "240",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 6360,
+      "medal": "bronze"
+    },
+    {
+      "id": "241",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 6720,
+      "medal": "bronze"
+    },
+    {
+      "id": "242",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 6720,
+      "medal": "bronze"
+    },
+    {
+      "id": "243",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 6900,
+      "medal": "bronze"
+    },
+    {
+      "id": "244",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 7260,
+      "medal": "bronze"
+    },
+    {
+      "id": "245",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 7260,
+      "medal": "bronze"
+    },
+    {
+      "id": "246",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 7320,
+      "medal": "bronze"
+    },
+    {
+      "id": "247",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 7320,
+      "medal": "bronze"
+    },
+    {
+      "id": "248",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 7380,
+      "medal": "bronze"
+    },
+    {
+      "id": "249",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 7380,
+      "medal": "bronze"
+    },
+    {
+      "id": "250",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 7560,
+      "medal": "bronze"
+    },
+    {
+      "id": "251",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 7560,
+      "medal": "bronze"
+    },
+    {
+      "id": "252",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 7620,
+      "medal": "bronze"
+    },
+    {
+      "id": "253",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 7980,
+      "medal": "bronze"
+    },
+    {
+      "id": "254",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 8460,
+      "medal": "bronze"
+    },
+    {
+      "id": "255",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 8520,
+      "medal": "bronze"
+    },
+    {
+      "id": "256",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 8580,
+      "medal": "bronze"
+    },
+    {
+      "id": "257",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 8580,
+      "medal": null
+    },
+    {
+      "id": "258",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 8640,
+      "medal": null
+    },
+    {
+      "id": "259",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 9060,
+      "medal": null
+    },
+    {
+      "id": "260",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 9060,
+      "medal": null
+    },
+    {
+      "id": "261",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 9120,
+      "medal": null
+    },
+    {
+      "id": "262",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 9180,
+      "medal": null
+    },
+    {
+      "id": "263",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 9360,
+      "medal": null
+    },
+    {
+      "id": "264",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 9840,
+      "medal": null
+    },
+    {
+      "id": "265",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 9900,
+      "medal": null
+    },
+    {
+      "id": "266",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 9960,
+      "medal": null
+    },
+    {
+      "id": "267",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 9960,
+      "medal": null
+    },
+    {
+      "id": "268",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 10500,
+      "medal": null
+    },
+    {
+      "id": "269",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 10560,
+      "medal": null
+    },
+    {
+      "id": "270",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 10620,
+      "medal": null
+    },
+    {
+      "id": "271",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 10860,
+      "medal": null
+    },
+    {
+      "id": "272",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 10920,
+      "medal": null
+    },
+    {
+      "id": "273",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 11100,
+      "medal": null
+    },
+    {
+      "id": "274",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 11220,
+      "medal": null
+    },
+    {
+      "id": "275",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 11220,
+      "medal": null
+    },
+    {
+      "id": "276",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 11280,
+      "medal": null
+    },
+    {
+      "id": "277",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 11520,
+      "medal": null
+    },
+    {
+      "id": "278",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 11580,
+      "medal": null
+    },
+    {
+      "id": "279",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 11640,
+      "medal": null
+    },
+    {
+      "id": "280",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 11700,
+      "medal": null
+    },
+    {
+      "id": "281",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 11760,
+      "medal": null
+    },
+    {
+      "id": "282",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 11760,
+      "medal": null
+    },
+    {
+      "id": "283",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 11820,
+      "medal": null
+    },
+    {
+      "id": "284",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 12060,
+      "medal": null
+    },
+    {
+      "id": "285",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 12420,
+      "medal": null
+    },
+    {
+      "id": "286",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 12600,
+      "medal": null
+    },
+    {
+      "id": "287",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 12660,
+      "medal": null
+    },
+    {
+      "id": "288",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 13020,
+      "medal": null
+    },
+    {
+      "id": "289",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 13200,
+      "medal": null
+    },
+    {
+      "id": "290",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 13200,
+      "medal": null
+    },
+    {
+      "id": "291",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 13260,
+      "medal": null
+    },
+    {
+      "id": "292",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 13320,
+      "medal": null
+    },
+    {
+      "id": "293",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 13560,
+      "medal": null
+    },
+    {
+      "id": "294",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 13680,
+      "medal": null
+    },
+    {
+      "id": "295",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 13680,
+      "medal": null
+    },
+    {
+      "id": "296",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 13800,
+      "medal": null
+    },
+    {
+      "id": "297",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 13800,
+      "medal": null
+    },
+    {
+      "id": "298",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 13800,
+      "medal": null
+    },
+    {
+      "id": "299",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 14100,
+      "medal": null
+    },
+    {
+      "id": "300",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 14160,
+      "medal": null
+    },
+    {
+      "id": "301",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 14340,
+      "medal": null
+    },
+    {
+      "id": "302",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 14400,
+      "medal": null
+    },
+    {
+      "id": "303",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 14400,
+      "medal": null
+    },
+    {
+      "id": "304",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 14580,
+      "medal": null
+    },
+    {
+      "id": "305",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 14700,
+      "medal": null
+    },
+    {
+      "id": "306",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 14700,
+      "medal": null
+    },
+    {
+      "id": "307",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 14760,
+      "medal": null
+    },
+    {
+      "id": "308",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 14820,
+      "medal": null
+    },
+    {
+      "id": "309",
+      "official": false,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 14820,
+      "medal": null
+    },
+    {
+      "id": "310",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 14820,
+      "medal": null
+    },
+    {
+      "id": "311",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 15060,
+      "medal": null
+    },
+    {
+      "id": "312",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 15120,
+      "medal": null
+    },
+    {
+      "id": "313",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 15180,
+      "medal": null
+    },
+    {
+      "id": "314",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 15360,
+      "medal": null
+    },
+    {
+      "id": "315",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 15600,
+      "medal": null
+    },
+    {
+      "id": "316",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 15600,
+      "medal": null
+    },
+    {
+      "id": "317",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 15660,
+      "medal": null
+    },
+    {
+      "id": "318",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 15660,
+      "medal": null
+    },
+    {
+      "id": "319",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 15840,
+      "medal": null
+    },
+    {
+      "id": "320",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 15960,
+      "medal": null
+    },
+    {
+      "id": "321",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 16200,
+      "medal": null
+    },
+    {
+      "id": "322",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 16260,
+      "medal": null
+    },
+    {
+      "id": "323",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 16380,
+      "medal": null
+    },
+    {
+      "id": "324",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 16680,
+      "medal": null
+    },
+    {
+      "id": "325",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 16860,
+      "medal": null
+    },
+    {
+      "id": "326",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 17220,
+      "medal": null
+    },
+    {
+      "id": "327",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 17220,
+      "medal": null
+    },
+    {
+      "id": "328",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 17280,
+      "medal": null
+    },
+    {
+      "id": "329",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 17520,
+      "medal": null
+    },
+    {
+      "id": "330",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 17580,
+      "medal": null
+    },
+    {
+      "id": "331",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 18240,
+      "medal": null
+    },
+    {
+      "id": "332",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 18720,
+      "medal": null
+    },
+    {
+      "id": "333",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 18780,
+      "medal": null
+    },
+    {
+      "id": "334",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 18960,
+      "medal": null
+    },
+    {
+      "id": "335",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 19020,
+      "medal": null
+    },
+    {
+      "id": "336",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 19320,
+      "medal": null
+    },
+    {
+      "id": "337",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 19500,
+      "medal": null
+    },
+    {
+      "id": "338",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 19740,
+      "medal": null
+    },
+    {
+      "id": "339",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 20400,
+      "medal": null
+    },
+    {
+      "id": "340",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 21480,
+      "medal": null
+    },
+    {
+      "id": "341",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 22140,
+      "medal": null
+    },
+    {
+      "id": "342",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 22260,
+      "medal": null
+    },
+    {
+      "id": "343",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 22320,
+      "medal": null
+    },
+    {
+      "id": "344",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "D"
+      ],
+      "penalty_seconds": 22380,
+      "medal": null
+    },
+    {
+      "id": "345",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 22380,
+      "medal": null
+    },
+    {
+      "id": "346",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 22620,
+      "medal": null
+    },
+    {
+      "id": "347",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 22680,
+      "medal": null
+    },
+    {
+      "id": "348",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 22800,
+      "medal": null
+    },
+    {
+      "id": "349",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 23160,
+      "medal": null
+    },
+    {
+      "id": "350",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 23400,
+      "medal": null
+    },
+    {
+      "id": "351",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 23700,
+      "medal": null
+    },
+    {
+      "id": "352",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 23760,
+      "medal": null
+    },
+    {
+      "id": "353",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 23820,
+      "medal": null
+    },
+    {
+      "id": "354",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 24900,
+      "medal": null
+    },
+    {
+      "id": "355",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 25200,
+      "medal": null
+    },
+    {
+      "id": "356",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 25320,
+      "medal": null
+    },
+    {
+      "id": "357",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 26880,
+      "medal": null
+    },
+    {
+      "id": "358",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 27060,
+      "medal": null
+    },
+    {
+      "id": "359",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 29460,
+      "medal": null
+    },
+    {
+      "id": "360",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 30360,
+      "medal": null
+    },
+    {
+      "id": "361",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 31800,
+      "medal": null
+    },
+    {
+      "id": "362",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 33120,
+      "medal": null
+    },
+    {
+      "id": "363",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 33480,
+      "medal": null
+    },
+    {
+      "id": "364",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 34980,
+      "medal": null
+    },
+    {
+      "id": "365",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 35520,
+      "medal": null
+    },
+    {
+      "id": "366",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 36240,
+      "medal": null
+    },
+    {
+      "id": "367",
+      "official": false,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 40560,
+      "medal": null
+    },
+    {
+      "id": "368",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 40620,
+      "medal": null
+    },
+    {
+      "id": "369",
+      "official": false,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 41400,
+      "medal": null
+    },
+    {
+      "id": "370",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 43380,
+      "medal": null
+    },
+    {
+      "id": "371",
+      "official": true,
+      "solved": 2,
+      "accepted": [
+        "C",
+        "G"
+      ],
+      "penalty_seconds": 45000,
+      "medal": null
+    },
+    {
+      "id": "372",
+      "official": true,
+      "solved": 1,
+      "accepted": [
+        "C"
+      ],
+      "penalty_seconds": 1020,
+      "medal": null
+    },
+    {
+      "id": "373",
+      "official": true,
+      "solved": 1,
+      "accepted": [
+        "C"
+      ],
+      "penalty_seconds": 1800,
+      "medal": null
+    },
+    {
+      "id": "374",
+      "official": true,
+      "solved": 1,
+      "accepted": [
+        "C"
+      ],
+      "penalty_seconds": 1920,
+      "medal": null
+    },
+    {
+      "id": "375",
+      "official": true,
+      "solved": 1,
+      "accepted": [
+        "C"
+      ],
+      "penalty_seconds": 2160,
+      "medal": null
+    },
+    {
+      "id": "376",
+      "official": true,
+      "solved": 1,
+      "accepted": [
+        "C"
+      ],
+      "penalty_seconds": 2220,
+      "medal": null
+    },
+    {
+      "id": "377",
+      "official": true,
+      "solved": 1,
+      "accepted": [
+        "C"
+      ],
+      "penalty_seconds": 2640,
+      "medal": null
+    },
+    {
+      "id": "378",
+      "official": true,
+      "solved": 1,
+      "accepted": [
+        "C"
+      ],
+      "penalty_seconds": 2820,
+      "medal": null
+    },
+    {
+      "id": "379",
+      "official": true,
+      "solved": 1,
+      "accepted": [
+        "C"
+      ],
+      "penalty_seconds": 2880,
+      "medal": null
+    },
+    {
+      "id": "380",
+      "official": true,
+      "solved": 1,
+      "accepted": [
+        "C"
+      ],
+      "penalty_seconds": 2880,
+      "medal": null
+    },
+    {
+      "id": "381",
+      "official": true,
+      "solved": 1,
+      "accepted": [
+        "C"
+      ],
+      "penalty_seconds": 3060,
+      "medal": null
+    },
+    {
+      "id": "382",
+      "official": true,
+      "solved": 1,
+      "accepted": [
+        "C"
+      ],
+      "penalty_seconds": 3240,
+      "medal": null
+    },
+    {
+      "id": "383",
+      "official": true,
+      "solved": 1,
+      "accepted": [
+        "C"
+      ],
+      "penalty_seconds": 3360,
+      "medal": null
+    },
+    {
+      "id": "384",
+      "official": true,
+      "solved": 1,
+      "accepted": [
+        "C"
+      ],
+      "penalty_seconds": 3420,
+      "medal": null
+    },
+    {
+      "id": "385",
+      "official": true,
+      "solved": 1,
+      "accepted": [
+        "C"
+      ],
+      "penalty_seconds": 3480,
+      "medal": null
+    },
+    {
+      "id": "386",
+      "official": true,
+      "solved": 1,
+      "accepted": [
+        "C"
+      ],
+      "penalty_seconds": 3900,
+      "medal": null
+    },
+    {
+      "id": "387",
+      "official": true,
+      "solved": 1,
+      "accepted": [
+        "C"
+      ],
+      "penalty_seconds": 4020,
+      "medal": null
+    },
+    {
+      "id": "388",
+      "official": true,
+      "solved": 1,
+      "accepted": [
+        "C"
+      ],
+      "penalty_seconds": 4200,
+      "medal": null
+    },
+    {
+      "id": "389",
+      "official": true,
+      "solved": 1,
+      "accepted": [
+        "C"
+      ],
+      "penalty_seconds": 4800,
+      "medal": null
+    },
+    {
+      "id": "390",
+      "official": true,
+      "solved": 1,
+      "accepted": [
+        "C"
+      ],
+      "penalty_seconds": 5100,
+      "medal": null
+    },
+    {
+      "id": "391",
+      "official": true,
+      "solved": 1,
+      "accepted": [
+        "C"
+      ],
+      "penalty_seconds": 5520,
+      "medal": null
+    },
+    {
+      "id": "392",
+      "official": true,
+      "solved": 1,
+      "accepted": [
+        "C"
+      ],
+      "penalty_seconds": 5580,
+      "medal": null
+    },
+    {
+      "id": "393",
+      "official": false,
+      "solved": 1,
+      "accepted": [
+        "C"
+      ],
+      "penalty_seconds": 5940,
+      "medal": null
+    },
+    {
+      "id": "394",
+      "official": true,
+      "solved": 1,
+      "accepted": [
+        "C"
+      ],
+      "penalty_seconds": 6240,
+      "medal": null
+    },
+    {
+      "id": "395",
+      "official": true,
+      "solved": 1,
+      "accepted": [
+        "C"
+      ],
+      "penalty_seconds": 6360,
+      "medal": null
+    },
+    {
+      "id": "396",
+      "official": true,
+      "solved": 1,
+      "accepted": [
+        "C"
+      ],
+      "penalty_seconds": 7080,
+      "medal": null
+    },
+    {
+      "id": "397",
+      "official": true,
+      "solved": 1,
+      "accepted": [
+        "C"
+      ],
+      "penalty_seconds": 7080,
+      "medal": null
+    },
+    {
+      "id": "398",
+      "official": true,
+      "solved": 1,
+      "accepted": [
+        "C"
+      ],
+      "penalty_seconds": 7500,
+      "medal": null
+    },
+    {
+      "id": "399",
+      "official": true,
+      "solved": 1,
+      "accepted": [
+        "C"
+      ],
+      "penalty_seconds": 7560,
+      "medal": null
+    },
+    {
+      "id": "400",
+      "official": true,
+      "solved": 1,
+      "accepted": [
+        "C"
+      ],
+      "penalty_seconds": 7740,
+      "medal": null
+    },
+    {
+      "id": "401",
+      "official": true,
+      "solved": 1,
+      "accepted": [
+        "C"
+      ],
+      "penalty_seconds": 7920,
+      "medal": null
+    },
+    {
+      "id": "402",
+      "official": true,
+      "solved": 1,
+      "accepted": [
+        "C"
+      ],
+      "penalty_seconds": 7920,
+      "medal": null
+    },
+    {
+      "id": "403",
+      "official": true,
+      "solved": 1,
+      "accepted": [
+        "C"
+      ],
+      "penalty_seconds": 8460,
+      "medal": null
+    },
+    {
+      "id": "404",
+      "official": true,
+      "solved": 1,
+      "accepted": [
+        "C"
+      ],
+      "penalty_seconds": 8820,
+      "medal": null
+    },
+    {
+      "id": "405",
+      "official": true,
+      "solved": 1,
+      "accepted": [
+        "C"
+      ],
+      "penalty_seconds": 9120,
+      "medal": null
+    },
+    {
+      "id": "406",
+      "official": true,
+      "solved": 1,
+      "accepted": [
+        "C"
+      ],
+      "penalty_seconds": 9180,
+      "medal": null
+    },
+    {
+      "id": "407",
+      "official": true,
+      "solved": 1,
+      "accepted": [
+        "C"
+      ],
+      "penalty_seconds": 10800,
+      "medal": null
+    },
+    {
+      "id": "408",
+      "official": true,
+      "solved": 1,
+      "accepted": [
+        "C"
+      ],
+      "penalty_seconds": 12420,
+      "medal": null
+    },
+    {
+      "id": "409",
+      "official": true,
+      "solved": 1,
+      "accepted": [
+        "C"
+      ],
+      "penalty_seconds": 13020,
+      "medal": null
+    },
+    {
+      "id": "410",
+      "official": true,
+      "solved": 1,
+      "accepted": [
+        "C"
+      ],
+      "penalty_seconds": 13440,
+      "medal": null
+    },
+    {
+      "id": "411",
+      "official": true,
+      "solved": 1,
+      "accepted": [
+        "C"
+      ],
+      "penalty_seconds": 16740,
+      "medal": null
+    },
+    {
+      "id": "412",
+      "official": true,
+      "solved": 1,
+      "accepted": [
+        "C"
+      ],
+      "penalty_seconds": 17880,
+      "medal": null
+    },
+    {
+      "id": "413",
+      "official": true,
+      "solved": 1,
+      "accepted": [
+        "C"
+      ],
+      "penalty_seconds": 19680,
+      "medal": null
+    },
+    {
+      "id": "414",
+      "official": true,
+      "solved": 0,
+      "accepted": [],
+      "penalty_seconds": 0,
+      "medal": null
+    },
+    {
+      "id": "415",
+      "official": true,
+      "solved": 0,
+      "accepted": [],
+      "penalty_seconds": 0,
+      "medal": null
+    },
+    {
+      "id": "416",
+      "official": true,
+      "solved": 0,
+      "accepted": [],
+      "penalty_seconds": 0,
+      "medal": null
+    },
+    {
+      "id": "417",
+      "official": true,
+      "solved": 0,
+      "accepted": [],
+      "penalty_seconds": 0,
+      "medal": null
+    }
+  ]
+}
