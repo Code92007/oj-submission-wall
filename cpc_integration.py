@@ -394,8 +394,55 @@ class Integration:
             db.execute('insert into cpc_onsite_history(evidence_id,body,created) values (?,?,?)', (key,'{"revoked":true}',int(time.time())))
 
 
+TIJING_ORIGIN = 'https://tijing.wannafly.cn'
+
+
+def tijing_progress(handler, service):
+    """Return only matches for this signed-in member and the requested problem IDs."""
+    if handler.headers.get('Origin') != TIJING_ORIGIN:
+        handler.send_error_json(403, '请求来源无效')
+        return
+    headers = [('Access-Control-Allow-Origin', TIJING_ORIGIN),
+               ('Access-Control-Allow-Credentials', 'true'), ('Vary', 'Origin')]
+    principal = service.app.get_current_principal(handler)
+    if not principal or principal['type'] != 'user':
+        handler.send_json(401, {'ok': False}, headers)
+        return
+    try:
+        body = service.app.read_json_body(handler)
+        keys = body.get('keys')
+        if (not isinstance(keys, list) or len(keys) > 1500 or set(body) - {'keys', 'subject'}
+                or any(not isinstance(key, str) or not 2 < len(key) <= 128
+                       or key.count(':') != 1 or not all(key.split(':')) for key in keys)):
+            raise ValueError('题号列表无效')
+    except ValueError:
+        handler.send_json(400, {'ok': False}, headers)
+        return
+
+    owner = str(principal['id'])
+    with service.db() as db:
+        subject = service.subject(db, owner)
+    if 'subject' in body and body['subject'] != subject:
+        handler.send_json(409, {'ok': False}, headers)
+        return
+
+    from knowledge_export import knowledge_snapshot
+    snapshot = knowledge_snapshot(service, owner)
+    if not snapshot.get('complete'):
+        handler.send_json(503, {'ok': False}, headers)
+        return
+    accepted = {r['key'] for r in snapshot['records'] if r['kind'] == 'personal'}
+    solved = sorted(key for key in set(keys)
+                    if service.app.canonical_problem_key(*key.split(':', 1)) in accepted)
+    handler.send_json(200, {'ok': True, 'subject': subject, 'username': principal['username'],
+                            'solved': solved}, headers)
+
+
 def handle(handler, service, post=False):
     path = urlsplit(handler.path).path
+    if post and path == '/api/integration/v1/me/tijing':
+        tijing_progress(handler, service)
+        return True
     if path not in {'/api/cpc/me','/api/cpc/claim','/api/cpc/token','/api/cpc/token/revoke','/api/cpc/refresh','/api/cpc/handle-kind','/api/integration/v1/me/progress/snapshot'}:
         return False
     try:
